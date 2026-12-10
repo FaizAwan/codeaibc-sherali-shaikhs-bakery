@@ -1,2 +1,5 @@
-# codeaibc-sherali-shaikhs-bakery
-Shaikh's Bakery by Sher Ali
+# Shaikh's Bakery
+
+Built by **Sher Ali** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/sherali/shaikhs-bakery/
