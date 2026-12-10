@@ -1,6 +1,12 @@
 /* ===== Data store (localStorage) =====
    All app data lives in one object persisted to localStorage.
    Access it via Store.get(), Store.set(), Store.add(), etc. */
+
+// Create the shared page registry early. Every js/pages/*.js file adds
+// its render function here (e.g. Pages.products = ...), and those files
+// load BEFORE app.js, so the registry must exist before they run.
+window.Pages = window.Pages || {};
+
 const Store = (() => {
   const KEY = "gcbms_v1";
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
